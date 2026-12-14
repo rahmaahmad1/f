@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة شذور | الأكاديمية التدريبية والواحة الأدبية</title>
+  <meta name="description" content="منصة شذور — فضاء عربي يجمع بين التدريب والتطوير، البحث التاريخي، الواحة الأدبية والمؤلفات، والمكتبة المجانية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- Top Header / Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-emblem">ش</span>
+        <span class="brand-text">
+          <strong id="brandTitle">شذور</strong>
+          <small id="brandSubtitle">للمعرفة والأدب والتدريب</small>
+        </span>
+      </a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active" data-nav="home">الرئيسية</a>
+        <a href="#about" class="nav-link" data-nav="about">من أنا</a>
+        <a href="#courses" class="nav-link" data-nav="courses">الأكاديمية والدورات</a>
+        <a href="#research" class="nav-link" data-nav="research">الأبحاث والمقالات</a>
+        <a href="#oasis" class="nav-link" data-nav="oasis">الواحة الأدبية والمؤلفات</a>
+        <a href="#library" class="nav-link" data-nav="library">المكتبة المجانية</a>
+        <a href="#contact" class="nav-link" data-nav="contact">تواصل معي</a>
+      </nav>
+
+      <div class="header-actions" id="headerActions">
+        <!-- Populated dynamically based on auth state -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Account Pending / Status Banner (shown when logged-in student is pending) -->
+  <div id="statusBanner" class="status-banner hidden"></div>
+
+  <!-- Main Content -->
+  <main id="appMain" class="app-main">
+    <!-- Views rendered dynamically -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand footer-brand-logo">
+          <span class="brand-emblem">ش</span>
+          <span class="brand-text">
+            <strong>منصة شذور (Shozoor)</strong>
+            <small>التدريب والتطوير • البحث التاريخي • الواحة الأدبية</small>
+          </span>
+        </div>
+        <p class="footer-desc">
+          واجهة رقمية معرفية باللغة العربية تجمع بين رصانة البحث الأكاديمي وجمال الكلمة الأدبية، مع بوابة دورات محمية ونظام دفع وقبول بإشراف الإدارة.
+        </p>
+      </div>
+      <div>
+        <h4>روابط المنصة</h4>
+        <ul class="footer-links">
+          <li><a href="#home" data-nav="home">الرئيسية</a></li>
+          <li><a href="#about" data-nav="about">من أنا</a></li>
+          <li><a href="#courses" data-nav="courses">أكاديمية شذور</a></li>
+          <li><a href="#research" data-nav="research">الأبحاث والمقالات</a></li>
+          <li><a href="#oasis" data-nav="oasis">الواحة الأدبية والمؤلفات</a></li>
+          <li><a href="#library" data-nav="library">المكتبة المجانية</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>التواصل والدفع</h4>
+        <ul class="footer-links" id="footerSocialLinks">
+          <li><a href="#contact" data-nav="contact">نموذج المراسلة المباشر</a></li>
+          <li><span>الدفع المتاح: إنستا باي &bull; فيزا/ماستركارد</span></li>
+          <li><span>التسجيل متاح لجميع دول العالم برقم الهاتف</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 منصة شذور — جميع الحقوق محفوظة</span>
+        <span>مصمم بعناية لدعم العربية (RTL) وكافة الأجهزة</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Root -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modalCard">
+      <button class="modal-close" id="modalCloseBtn" aria-label="إغلاق">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
